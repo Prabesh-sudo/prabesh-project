@@ -108,19 +108,22 @@
           </div>
         </nav>
 
-        <!-- HOME -->
+        <!-- ================= HOME ================= -->
+
         <section id="home" class="page active">
-          <div class="hero">
+          <!-- Hero Section -->
+          <section class="hero">
             <div class="container">
               <div class="row align-items-center">
                 <div class="col-lg-6">
-                  <h1 class="display-3 fw-bold">Modern Shopping Starts Here</h1>
+                  <h1 class="display-4 fw-bold">Shop Smarter, Live Better</h1>
 
-                  <p class="lead mt-4">
-                    Discover premium products at amazing prices.
+                  <p class="lead">
+                    Discover the latest fashion, electronics, jewellery and
+                    more.
                   </p>
 
-                  <button class="btn btn-warning btn-lg mt-3">Shop Now</button>
+                  <button class="btn btn-warning btn-lg">Shop Now</button>
                 </div>
 
                 <div class="col-lg-6 text-center">
@@ -132,7 +135,82 @@
                 </div>
               </div>
             </div>
-          </div>
+          </section>
+
+          <!-- Search + Filter -->
+
+          <section class="container py-5">
+            <div class="controls">
+              <input
+                type="text"
+                id="search"
+                class="form-control"
+                placeholder="Search products..."
+              />
+
+              <div class="categories">
+                <button class="btn btn-outline-dark active-btn">All</button>
+
+                <button class="btn btn-outline-dark">Electronics</button>
+
+                <button class="btn btn-outline-dark">Jewellery</button>
+
+                <button class="btn btn-outline-dark">Men's</button>
+
+                <button class="btn btn-outline-dark">Women's</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Products -->
+
+          <section class="container pb-5">
+            <h2 class="mb-4 fw-bold">Featured Products</h2>
+
+            <div id="product-grid">
+              <!-- Cards will be added in Milestone 4 -->
+
+              <div class="product-card">
+                <img src="https://picsum.photos/250/250" />
+
+                <h5>Product Name</h5>
+
+                <p>$99.99</p>
+
+                <button class="btn btn-warning">Add to Cart</button>
+              </div>
+
+              <div class="product-card">
+                <img src="https://picsum.photos/251/250" />
+
+                <h5>Product Name</h5>
+
+                <p>$79.99</p>
+
+                <button class="btn btn-warning">Add to Cart</button>
+              </div>
+
+              <div class="product-card">
+                <img src="https://picsum.photos/252/250" />
+
+                <h5>Product Name</h5>
+
+                <p>$129.99</p>
+
+                <button class="btn btn-warning">Add to Cart</button>
+              </div>
+
+              <div class="product-card">
+                <img src="https://picsum.photos/253/250" />
+
+                <h5>Product Name</h5>
+
+                <p>$49.99</p>
+
+                <button class="btn btn-warning">Add to Cart</button>
+              </div>
+            </div>
+          </section>
         </section>
 
         <!-- ABOUT -->
