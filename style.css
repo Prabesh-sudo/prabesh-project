@@ -310,4 +310,174 @@ footer {
   font-weight: bold;
 
   text-align: center;
+} /* ================= Newsletter ================= */
+
+.newsletter {
+  background: var(--secondary-color);
+
+  color: white;
+}
+
+.newsletter-box {
+  max-width: 700px;
+
+  margin: auto;
+
+  text-align: center;
+}
+
+.newsletter-form {
+  display: flex;
+
+  gap: 15px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  margin-top: 20px;
+}
+
+.newsletter-form input {
+  flex: 1;
+
+  min-width: 250px;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 8px;
+}
+
+/* ================= Back To Top ================= */
+
+#backToTop {
+  position: fixed;
+
+  bottom: 25px;
+
+  right: 25px;
+
+  width: 55px;
+
+  height: 55px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: var(--primary-color);
+
+  color: white;
+
+  font-size: 24px;
+
+  cursor: pointer;
+
+  display: none;
+
+  box-shadow: var(--box-shadow);
+
+  transition: 0.3s;
+
+  z-index: 999;
+}
+
+#backToTop:hover {
+  transform: translateY(-5px);
+}
+
+/* ================= Product Card ================= */
+
+.product-card {
+  transition: 0.35s;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= Buttons ================= */
+
+.btn {
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* ================= Navigation ================= */
+
+.nav-link.active {
+  color: var(--primary-color) !important;
+
+  font-weight: bold;
+}
+
+/* ================= Scroll Animation ================= */
+
+.reveal {
+  opacity: 0;
+
+  transform: translateY(40px);
+
+  transition: all 0.7s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 992px) {
+  .hero {
+    text-align: center;
+  }
+
+  .hero img {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+  }
+
+  #backToTop {
+    width: 45px;
+
+    height: 45px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .controls input,
+  .controls select,
+  .controls button {
+    width: 100%;
+  }
 }

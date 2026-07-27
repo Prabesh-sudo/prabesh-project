@@ -261,3 +261,82 @@ function clearErrors() {
     error.textContent = "";
   });
 }
+// ============================
+// Active Navigation
+// ============================
+
+const navItems = document.querySelectorAll(".nav-route");
+
+navItems.forEach((link) => {
+  link.addEventListener("click", () => {
+    navItems.forEach((item) => item.classList.remove("active"));
+
+    link.classList.add("active");
+  });
+});
+
+// ============================
+// Back To Top
+// ============================
+
+const topButton = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 300) {
+    topButton.style.display = "block";
+  } else {
+    topButton.style.display = "none";
+  }
+});
+
+topButton.addEventListener("click", () => {
+  window.scrollTo({
+    top: 0,
+
+    behavior: "smooth",
+  });
+});
+
+// ============================
+// Newsletter Validation
+// ============================
+
+const newsletter = document.getElementById("newsletterForm");
+
+newsletter.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const email = document.getElementById("newsletterEmail");
+
+  const message = document.getElementById("newsletterMessage");
+
+  const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (regex.test(email.value)) {
+    message.style.color = "lime";
+
+    message.textContent = "Successfully subscribed!";
+
+    newsletter.reset();
+  } else {
+    message.style.color = "yellow";
+
+    message.textContent = "Please enter a valid email.";
+  }
+});
+
+// ============================
+// Reveal Animation
+// ============================
+
+const reveals = document.querySelectorAll(".product-card");
+
+window.addEventListener("scroll", () => {
+  reveals.forEach((card) => {
+    const top = card.getBoundingClientRect().top;
+
+    if (top < window.innerHeight - 100) {
+      card.classList.add("active");
+    }
+  });
+});
