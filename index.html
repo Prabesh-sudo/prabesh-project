@@ -137,30 +137,36 @@
             </div>
           </section>
 
-          <!-- Search + Filter -->
+   <section class="container py-5">
 
-          <section class="container py-5">
-            <div class="controls">
-              <input
-                type="text"
-                id="search"
-                class="form-control"
-                placeholder="Search products..."
-              />
+    <div class="controls">
 
-              <div class="categories">
-                <button class="btn btn-outline-dark active-btn">All</button>
+        <input
+            type="text"
+            id="search"
+            class="form-control"
+            placeholder="Search products...">
 
-                <button class="btn btn-outline-dark">Electronics</button>
+        <select id="categoryFilter" class="form-select">
 
-                <button class="btn btn-outline-dark">Jewellery</button>
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="jewelery">Jewellery</option>
+            <option value="men's clothing">Men's Clothing</option>
+            <option value="women's clothing">Women's Clothing</option>
 
-                <button class="btn btn-outline-dark">Men's</button>
+        </select>
 
-                <button class="btn btn-outline-dark">Women's</button>
-              </div>
-            </div>
-          </section>
+        <button class="btn btn-dark">
+            🛒 Cart
+            <span id="cart-count" class="badge bg-warning text-dark">
+                0
+            </span>
+        </button>
+
+    </div>
+
+</section>
 
          <!-- ================= Products ================= -->
 

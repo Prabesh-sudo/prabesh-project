@@ -244,3 +244,49 @@ footer {
 
   gap: 25px;
 }
+.controls {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.controls input {
+  flex: 2;
+}
+
+.controls select {
+  flex: 1;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: contain;
+}
+
+.product-card h5 {
+  font-size: 1rem;
+  margin: 15px 0;
+}
+
+.product-card button {
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .controls input,
+  .controls select,
+  .controls button {
+    width: 100%;
+  }
+}
