@@ -1,40 +1,8 @@
+// ======================
+// Router
+// ======================
+
 const pages = document.querySelectorAll(".page");
-
-const navLinks = document.querySelectorAll(".nav-link");
-
-function showPage(pageId) {
-  pages.forEach((page) => {
-    page.classList.remove("active");
-  });
-
-  document.getElementById(pageId).classList.add("active");
-}
-
-navLinks.forEach((link) => {
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-
-    const pageId = link.getAttribute("href").substring(1);
-
-    history.pushState(null, "", "#" + pageId);
-
-    showPage(pageId);
-  });
-});
-
-window.addEventListener("load", () => {
-  const hash = location.hash.substring(1) || "home";
-
-  showPage(hash);
-});
-
-window.addEventListener("popstate", () => {
-  const hash = location.hash.substring(1) || "home";
-
-  showPage(hash);
-});
-const pages = document.querySelectorAll(".page");
-
 const routes = document.querySelectorAll(".nav-route");
 
 function showPage(id) {
@@ -44,8 +12,8 @@ function showPage(id) {
 }
 
 routes.forEach((route) => {
-  route.addEventListener("click", (event) => {
-    event.preventDefault();
+  route.addEventListener("click", (e) => {
+    e.preventDefault();
 
     const id = route.getAttribute("href").substring(1);
 
@@ -59,6 +27,8 @@ window.addEventListener("load", () => {
   const page = location.hash.substring(1) || "home";
 
   showPage(page);
+
+  loadProducts();
 });
 
 window.addEventListener("popstate", () => {
@@ -66,3 +36,86 @@ window.addEventListener("popstate", () => {
 
   showPage(page);
 });
+
+// ======================
+// Fake Store API
+// ======================
+
+const API_URL = "https://fakestoreapi.com/products";
+
+const productGrid = document.getElementById("product-grid");
+
+const loading = document.getElementById("loading");
+
+const errorMessage = document.getElementById("error-message");
+
+const productCount = document.getElementById("product-count");
+
+// Fetch Products
+
+async function loadProducts() {
+  loading.style.display = "block";
+
+  errorMessage.classList.add("d-none");
+
+  try {
+    const response = await fetch(API_URL);
+
+    if (!response.ok) {
+      throw new Error("Unable to fetch products.");
+    }
+
+    const products = await response.json();
+
+    renderProducts(products);
+
+    productCount.textContent = `${products.length} Products`;
+  } catch (error) {
+    loading.style.display = "none";
+
+    errorMessage.classList.remove("d-none");
+
+    errorMessage.textContent =
+      "Failed to load products. Please try again later.";
+  }
+}
+
+// Render Products using .map()
+
+function renderProducts(products) {
+  loading.style.display = "none";
+
+  productGrid.innerHTML = products
+    .map(
+      (product) => `
+
+        <div class="product-card">
+
+            <img
+                src="${product.image}"
+                alt="${product.title}">
+
+            <h5>
+
+                ${product.title}
+
+            </h5>
+
+            <p>
+
+                £${product.price}
+
+            </p>
+
+            <button class="btn btn-warning w-100">
+
+                Add to Cart
+
+            </button>
+
+        </div>
+
+    `,
+    )
+    .join("");
+}

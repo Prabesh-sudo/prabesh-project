@@ -221,3 +221,26 @@ footer {
     justify-content: center;
   }
 }
+/* Loading */
+
+#loading {
+  display: none;
+}
+
+/* Error */
+
+#error-message {
+  max-width: 600px;
+
+  margin: auto;
+}
+
+/* Product Grid */
+
+#product-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+}
