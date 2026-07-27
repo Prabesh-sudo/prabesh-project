@@ -174,3 +174,90 @@ function updateCart() {
 
   document.getElementById("cart-count").textContent = cart.length;
 }
+// =============================
+// Contact Form Validation
+// =============================
+
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name");
+    const email = document.getElementById("email");
+    const subject = document.getElementById("subject");
+    const message = document.getElementById("message");
+
+    const success = document.getElementById("successMessage");
+
+    clearErrors();
+
+    let valid = true;
+
+    if (name.value.trim() === "") {
+      showError("nameError", "Name is required.");
+      name.classList.add("is-invalid");
+      valid = false;
+    } else {
+      name.classList.remove("is-invalid");
+      name.classList.add("is-valid");
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email.value.trim())) {
+      showError("emailError", "Enter a valid email address.");
+
+      email.classList.add("is-invalid");
+      valid = false;
+    } else {
+      email.classList.remove("is-invalid");
+      email.classList.add("is-valid");
+    }
+
+    if (subject.value.trim().length < 3) {
+      showError("subjectError", "Subject must contain at least 3 characters.");
+
+      subject.classList.add("is-invalid");
+      valid = false;
+    } else {
+      subject.classList.remove("is-invalid");
+      subject.classList.add("is-valid");
+    }
+
+    if (message.value.trim().length < 10) {
+      showError("messageError", "Message must contain at least 10 characters.");
+
+      message.classList.add("is-invalid");
+      valid = false;
+    } else {
+      message.classList.remove("is-invalid");
+      message.classList.add("is-valid");
+    }
+
+    if (valid) {
+      success.classList.remove("d-none");
+
+      contactForm.reset();
+
+      document
+        .querySelectorAll(".is-valid")
+        .forEach((input) => input.classList.remove("is-valid"));
+
+      setTimeout(() => {
+        success.classList.add("d-none");
+      }, 3000);
+    }
+  });
+}
+
+function showError(id, message) {
+  document.getElementById(id).textContent = message;
+}
+
+function clearErrors() {
+  document.querySelectorAll(".text-danger").forEach((error) => {
+    error.textContent = "";
+  });
+}
