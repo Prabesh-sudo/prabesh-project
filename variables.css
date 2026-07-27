@@ -1,20 +1,20 @@
 :root {
   /* Brand Colors */
 
-  --primary-color: #ff6b35;
+  --primary-color: #f57c51;
   --secondary-color: #2ec4b6;
-  --accent-color: #011627;
+  --accent-color: #0a0a0a;
 
   /* Background */
 
-  --background-color: #f8f9fa;
+  --background-color: #d3d3d3;
   --white: #ffffff;
-  --black: #222222;
+  --black: #000000;
 
   /* Text */
 
-  --text-color: #444444;
-  --heading-color: #111111;
+  --text-color: #000000;
+  --heading-color: #222020;
 
   /* Border */
 

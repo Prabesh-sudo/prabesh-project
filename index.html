@@ -6,396 +6,432 @@
 
     <title>ShopSphere | E-Commerce Landing Site</title>
 
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="variables.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <!-- Navigation -->
-    <header>
-      <nav>
-        <h2 class="logo">ShopSphere</h2>
+    <!-- ================= NAVBAR ================= -->
 
-        <ul>
-          <li>
-            <a href="#home" class="nav-link">Home</a>
-          </li>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="#"> ShopSphere </a>
 
-          <li>
-            <a href="#about" class="nav-link">About</a>
-          </li>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-          <li>
-            <a href="#contact" class="nav-link">Contact</a>
-          </li>
-        </ul>
-      </nav>
-    </header>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link nav-route" href="#home">Home</a>
+            </li>
 
-    <!-- HOME PAGE -->
+            <li class="nav-item">
+              <a class="nav-link nav-route" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link nav-route" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HOME ================= -->
 
     <section id="home" class="page active">
-      <h1>Welcome to ShopSphere</h1>
+      <!-- Hero -->
 
-      <p>Discover quality products at affordable prices.</p>
-    </section>
+      <section class="hero py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6">
+              <h1 class="display-4 fw-bold">Shop Smarter, Live Better</h1>
 
-    <!-- ABOUT PAGE -->
+              <p class="lead">
+                Discover amazing products with the best quality at affordable
+                prices.
+              </p>
 
-    <section id="about" class="page">
-      <h1>About Us</h1>
-
-      <p>
-        ShopSphere is a modern online shopping platform that delivers quality
-        products with fast and secure service.
-      </p>
-    </section>
-
-<!-- ================= CONTACT PAGE ================= -->
-
-<section id="contact" class="page">
-
-    <div class="container py-5">
-
-        <div class="row justify-content-center">
-
-            <div class="col-lg-8">
-
-                <div class="card shadow-lg border-0">
-
-                    <div class="card-body p-5">
-
-                        <h2 class="text-center mb-4 fw-bold">
-
-                            Contact ShopSphere
-
-                        </h2>
-
-                        <form id="contactForm" novalidate>
-
-                            <div class="mb-3">
-
-                                <label class="form-label">
-
-                                    Full Name
-
-                                </label>
-
-                                <input
-                                    type="text"
-                                    id="name"
-                                    class="form-control"
-                                    placeholder="Enter your name">
-
-                                <small class="text-danger" id="nameError"></small>
-
-                            </div>
-
-                            <div class="mb-3">
-
-                                <label class="form-label">
-
-                                    Email Address
-
-                                </label>
-
-                                <input
-                                    type="email"
-                                    id="email"
-                                    class="form-control"
-                                    placeholder="example@email.com">
-
-                                <small class="text-danger" id="emailError"></small>
-
-                            </div>
-
-                            <div class="mb-3">
-
-                                <label class="form-label">
-
-                                    Subject
-
-                                </label>
-
-                                <input
-                                    type="text"
-                                    id="subject"
-                                    class="form-control"
-                                    placeholder="Subject">
-
-                                <small class="text-danger" id="subjectError"></small>
-
-                            </div>
-
-                            <div class="mb-3">
-
-                                <label class="form-label">
-
-                                    Message
-
-                                </label>
-
-                                <textarea
-                                    id="message"
-                                    rows="5"
-                                    class="form-control"
-                                    placeholder="Write your message..."></textarea>
-
-                                <small class="text-danger" id="messageError"></small>
-
-                            </div>
-
-                            <button
-                                type="submit"
-                                class="btn btn-warning w-100">
-
-                                Send Message
-
-                            </button>
-
-                        </form>
-
-                        <div
-                            id="successMessage"
-                            class="alert alert-success mt-4 d-none">
-
-                            🎉 Your message has been sent successfully!
-
-                        </div>
-
-                    </div>
-
-                </div>
-
+              <button class="btn btn-warning btn-lg">Shop Now</button>
             </div>
 
-        </div>
-
-    </div>
-
-</section>
-
-
-        <!-- Bootstrap -->
-        <link
-          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-        />
-
-        <link rel="stylesheet" href="variables.css" />
-        <link rel="stylesheet" href="style.css" />
-      </head>
-      <body>
-        <!-- Navbar -->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-          <div class="container">
-            <a class="navbar-brand fw-bold fs-3" href="#"> ShopSphere </a>
-
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbar"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbar">
-              <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                  <a class="nav-link nav-route" href="#home">Home</a>
-                </li>
-
-                <li class="nav-item">
-                  <a class="nav-link nav-route" href="#about">About</a>
-                </li>
-
-                <li class="nav-item">
-                  <a class="nav-link nav-route" href="#contact">Contact</a>
-                </li>
-              </ul>
+            <div class="col-lg-6 text-center">
+              <img
+                src="https://picsum.photos/600/450"
+                class="img-fluid rounded shadow"
+                alt="Hero Image"
+              />
             </div>
           </div>
-        </nav>
+        </div>
+      </section>
 
-        <!-- ================= HOME ================= -->
+      <!-- Search & Filter -->
 
-        <section id="home" class="page active">
-          <!-- Hero Section -->
-          <section class="hero">
-            <div class="container">
-              <div class="row align-items-center">
-                <div class="col-lg-6">
-                  <h1 class="display-4 fw-bold">Shop Smarter, Live Better</h1>
-
-                  <p class="lead">
-                    Discover the latest fashion, electronics, jewellery and
-                    more.
-                  </p>
-
-                  <button class="btn btn-warning btn-lg">Shop Now</button>
-                </div>
-
-                <div class="col-lg-6 text-center">
-                  <img
-                    src="https://picsum.photos/600/450"
-                    class="img-fluid rounded shadow"
-                    alt="Hero Image"
-                  />
-                </div>
-              </div>
-            </div>
-          </section>
-
-   <section class="container py-5">
-
-    <div class="controls">
-
-        <input
+      <section class="container py-5">
+        <div class="controls">
+          <input
             type="text"
             id="search"
             class="form-control"
-            placeholder="Search products...">
+            placeholder="Search products..."
+          />
 
-        <select id="categoryFilter" class="form-select">
-
+          <select id="categoryFilter" class="form-select">
             <option value="all">All Categories</option>
+
             <option value="electronics">Electronics</option>
+
             <option value="jewelery">Jewellery</option>
+
             <option value="men's clothing">Men's Clothing</option>
+
             <option value="women's clothing">Women's Clothing</option>
+          </select>
 
-        </select>
-
-        <button class="btn btn-dark">
+          <button class="btn btn-dark">
             🛒 Cart
-            <span id="cart-count" class="badge bg-warning text-dark">
-                0
-            </span>
-        </button>
 
-    </div>
+            <span id="cart-count" class="badge bg-warning text-dark"> 0 </span>
+          </button>
+        </div>
+      </section>
 
-</section>
+      <!-- Products -->
 
-         <!-- ================= Products ================= -->
+      <section class="container pb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h2 class="fw-bold">Featured Products</h2>
 
-<section class="container pb-5">
+          <span id="product-count" class="badge bg-dark"> Loading... </span>
+        </div>
 
-    <div class="d-flex justify-content-between align-items-center mb-4">
+        <!-- Loading -->
 
-        <h2 class="fw-bold">Featured Products</h2>
+        <div id="loading" class="text-center py-5">
+          <div class="spinner-border text-warning"></div>
 
-        <span id="product-count" class="badge bg-dark">
-            Loading...
-        </span>
+          <p class="mt-3">Loading Products...</p>
+        </div>
 
-    </div>
+        <!-- Error -->
 
-    <!-- Loading Spinner -->
+        <div
+          id="error-message"
+          class="alert alert-danger d-none text-center"
+        ></div>
 
-    <div id="loading" class="text-center py-5">
+        <!-- Product Grid -->
 
-        <div class="spinner-border text-warning"></div>
+        <div id="product-grid"></div>
+      </section>
+    </section>
+    <!-- ================= ABOUT ================= -->
 
-        <p class="mt-3">Loading Products...</p>
+    <section id="about" class="page">
+      <div class="container py-5">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <img
+              src="https://picsum.photos/600/400"
+              class="img-fluid rounded shadow"
+              alt="About ShopSphere"
+            />
+          </div>
 
-    </div>
-
-    <!-- Error Message -->
-
-    <div
-        id="error-message"
-        class="alert alert-danger text-center d-none">
-
-    </div>
-
-    <!-- Product Grid -->
-
-    <div id="product-grid"></div>
-
-</section>
-
-        <!-- ABOUT -->
-
-        <section id="about" class="page">
-          <div class="container py-5">
+          <div class="col-lg-6">
             <h2 class="fw-bold mb-4">About ShopSphere</h2>
 
             <p>
-              ShopSphere is a modern e-commerce platform built with HTML,
-              Bootstrap and JavaScript. It provides quality products, secure
-              shopping and a responsive shopping experience.
+              ShopSphere is a modern e-commerce platform designed to provide
+              customers with quality products at affordable prices. Our mission
+              is to create an enjoyable shopping experience using modern web
+              technologies.
             </p>
+
+            <div class="row mt-4">
+              <div class="col-4 text-center">
+                <h3 class="text-warning fw-bold">500+</h3>
+
+                <p>Products</p>
+              </div>
+
+              <div class="col-4 text-center">
+                <h3 class="text-warning fw-bold">1000+</h3>
+
+                <p>Customers</p>
+              </div>
+
+              <div class="col-4 text-center">
+                <h3 class="text-warning fw-bold">24/7</h3>
+
+                <p>Support</p>
+              </div>
+            </div>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <!-- CONTACT -->
+    <!-- ================= CONTACT ================= -->
 
-        <section id="contact" class="page">
-          <div class="container py-5">
-            <h2 class="fw-bold">Contact Us</h2>
+    <section id="contact" class="page">
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card shadow-lg border-0">
+              <div class="card-body p-5">
+                <h2 class="text-center fw-bold mb-4">Contact ShopSphere</h2>
 
-            <p>Our support team is always ready to help.</p>
+                <form id="contactForm" novalidate>
+                  <div class="mb-3">
+                    <label class="form-label"> Full Name </label>
+
+                    <input
+                      type="text"
+                      id="name"
+                      class="form-control"
+                      placeholder="Enter your name"
+                    />
+
+                    <small class="text-danger" id="nameError"> </small>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label"> Email Address </label>
+
+                    <input
+                      type="email"
+                      id="email"
+                      class="form-control"
+                      placeholder="example@email.com"
+                    />
+
+                    <small class="text-danger" id="emailError"> </small>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label"> Subject </label>
+
+                    <input
+                      type="text"
+                      id="subject"
+                      class="form-control"
+                      placeholder="Subject"
+                    />
+
+                    <small class="text-danger" id="subjectError"> </small>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label"> Message </label>
+
+                    <textarea
+                      id="message"
+                      rows="5"
+                      class="form-control"
+                      placeholder="Write your message..."
+                    ></textarea>
+
+                    <small class="text-danger" id="messageError"> </small>
+                  </div>
+
+                  <button type="submit" class="btn btn-warning w-100">
+                    Send Message
+                  </button>
+                </form>
+
+                <div
+                  id="successMessage"
+                  class="alert alert-success mt-4 d-none"
+                >
+                  🎉 Your message has been sent successfully!
+                </div>
+              </div>
+            </div>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <!-- ================= Newsletter ================= -->
+    <!-- ================= NEWSLETTER ================= -->
 
-<section class="newsletter py-5">
-
-    <div class="container">
-
+    <section class="newsletter py-5">
+      <div class="container">
         <div class="newsletter-box">
+          <h2>Subscribe to our Newsletter</h2>
 
-            <h2>Subscribe to our Newsletter</h2>
+          <p>
+            Get exclusive offers and the latest products delivered directly to
+            your inbox.
+          </p>
 
-            <p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input
+              type="email"
+              id="newsletterEmail"
+              placeholder="Enter your email"
+            />
 
-                Get exclusive offers and new arrivals directly in your inbox.
+            <button type="submit" class="btn btn-warning">Subscribe</button>
+          </form>
 
-            </p>
+          <p id="newsletterMessage"></p>
+        </div>
+      </div>
+    </section>
+        <!-- ================= FOOTER ================= -->
 
-            <form id="newsletterForm" class="newsletter-form">
+    <footer class="bg-dark text-white py-5">
 
-                <input
-                    type="email"
-                    id="newsletterEmail"
-                    placeholder="Enter your email">
+        <div class="container">
 
-                <button
-                    class="btn btn-warning"
-                    type="submit">
+            <div class="row">
 
-                    Subscribe
+                <div class="col-lg-4 mb-4">
 
-                </button>
+                    <h3 class="fw-bold text-warning">
 
-            </form>
+                        ShopSphere
 
-            <p id="newsletterMessage"></p>
+                    </h3>
+
+                    <p>
+
+                        Your trusted online shopping destination.
+                        We provide quality products, secure shopping,
+                        and excellent customer service.
+
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4 mb-4">
+
+                    <h4 class="fw-bold">
+
+                        Quick Links
+
+                    </h4>
+
+                    <ul class="list-unstyled">
+
+                        <li>
+
+                            <a href="#home"
+                                class="nav-route text-white text-decoration-none">
+
+                                Home
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="#about"
+                                class="nav-route text-white text-decoration-none">
+
+                                About
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a href="#contact"
+                                class="nav-route text-white text-decoration-none">
+
+                                Contact
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h4 class="fw-bold">
+
+                        Contact
+
+                    </h4>
+
+                    <p>
+
+                        📧 support@shopsphere.com
+
+                    </p>
+
+                    <p>
+
+                        📞 +977-9841865047
+
+                    </p>
+
+                    <p>
+
+                        📍 Thimi-BKT, Nepal
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+
+                <p class="mb-0">
+
+                    © 2026 ShopSphere. All Rights Reserved.
+
+                </p>
+
+            </div>
 
         </div>
 
-    </div>
+    </footer>
 
-</section>
+    <!-- ================= BACK TO TOP ================= -->
 
-        <!-- Footer -->
+    <button id="backToTop">
 
-        <footer class="bg-dark text-white text-center py-4">
-          <p class="mb-0">© 2026 ShopSphere. All Rights Reserved.</p>
-        </footer>
+        ↑
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    </button>
 
-        <script src="script.js"></script>
-        <button id="backToTop">
+    <!-- Bootstrap JS -->
 
-    ↑
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
 
-</button>
-      </body>
-    </html>
+    <!-- Custom JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
   </body>
 </html>
