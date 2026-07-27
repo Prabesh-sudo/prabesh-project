@@ -64,3 +64,51 @@ h1 {
 p {
   font-size: 1.1rem;
 }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background-color);
+  font-family: var(--font-family);
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Hero */
+
+.hero {
+  padding: 100px 0;
+
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+
+  color: white;
+}
+
+.hero h1 {
+  font-weight: bold;
+}
+
+.hero img {
+  border-radius: 20px;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+footer {
+  margin-top: 50px;
+}
